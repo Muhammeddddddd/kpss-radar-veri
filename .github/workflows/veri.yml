@@ -1,15 +1,16 @@
 name: Veri güncelle
 
-# KPSS Radar'ın sunucu tarafı ilan listesi. Saatte bir İlan.gov.tr ve haberler, 2 saatte bir
-# İŞKUR, 3 saatte bir Resmî Gazete okunur; sonuç GitHub Pages'te (gh-pages dalı) yayımlanır
-# ve bildirimi açık telefonlara "kontrol et" sinyali gönderilir. Toplayıcı kodu gizli
-# kpss-radar deposundadır ve salt-okunur KAYNAK_ANAHTARI ile çekilir. Bu depo herkese açık
-# olduğu için GitHub Actions dakikaları ücretsizdir.
+# KPSS Radar'ın sunucu tarafı ilan listesi. Her gün 08.00, 12.00 ve 16.00'da (Türkiye saati)
+# İlan.gov.tr, İŞKUR, Resmî Gazete ve haberler okunur; sonuç GitHub Pages'te (gh-pages dalı)
+# yayımlanır ve bildirimi açık telefonlara "kontrol et" sinyali gönderilir. Asıl tetik sunucunun
+# /api/cron adresidir (cron-job.org bu saatlerde çağırır); GitHub'ın kendi zamanlayıcısı yedektir.
+# Toplayıcı kodu gizli kpss-radar deposundadır ve salt-okunur KAYNAK_ANAHTARI ile çekilir. Bu depo
+# herkese açık olduğu için GitHub Actions dakikaları ücretsizdir.
 on:
   schedule:
-    # Three tries an hour: GitHub sometimes drops scheduled runs; a try skips itself when the
-    # data was published less than 40 minutes ago.
-    - cron: '7,27,47 * * * *'
+    # 05/09/13 UTC = 08/12/16 Türkiye. A second try half an hour later, because GitHub sometimes
+    # drops scheduled runs; a try skips itself when the data was published less than 40 minutes ago.
+    - cron: '0,30 5,9,13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -32,7 +33,6 @@ jobs:
     steps:
       - id: p
         run: |
-          h=$((10#$(date -u +%H)))
           manual=${{ github.event_name == 'workflow_dispatch' }}
           run=true
           if [ "$manual" != true ]; then
@@ -42,8 +42,9 @@ jobs:
             if [ "$age" -lt 2400 ]; then run=false; fi
           fi
           echo "run=$run" >> "$GITHUB_OUTPUT"
-          echo "iskur=$([ "$manual" = true ] || [ $((h % 2)) -eq 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
-          echo "gazette=$([ "$manual" = true ] || [ $((h % 3)) -eq 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          # Three runs a day: every source is read on each of them.
+          echo "iskur=true" >> "$GITHUB_OUTPUT"
+          echo "gazette=true" >> "$GITHUB_OUTPUT"
 
   iskur:
     needs: plan
