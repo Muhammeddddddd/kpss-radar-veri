@@ -216,7 +216,7 @@ jobs:
         run: |
           sleep 90
           for i in 1 2 3; do
-            curl -fsS --max-time 90 -X POST https://kpss-radar-api.onrender.com/api/push/tick && exit 0
+            curl -fsS --max-time 90 -X POST "https://kpss-radar-api.onrender.com/api/push/tick?fresh=1" && exit 0
             sleep 20
           done
           echo "::warning::Sinyal gönderilemedi; telefonlar kendi zamanlayıcısıyla kontrol eder."
