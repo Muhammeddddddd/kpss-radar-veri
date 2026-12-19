@@ -1,0 +1,4567 @@
+{
+  "schema_version": 3,
+  "checked_at": "2026-12-19T13:32:28.768899+03:00",
+  "coverage": {
+    "province_count": 37,
+    "failed_provinces": [],
+    "listed_open": 106,
+    "records": 105,
+    "dated": 14,
+    "outcomes": {
+      "form_without_publication_day": 45,
+      "form_without_dates": 46,
+      "dated_form": 14,
+      "closed_by_form": 1
+    }
+  },
+  "records": [
+    {
+      "url": "https://www.iskur.gov.tr/medya/omuk1bzh/finike-sydv-25122026.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Finike Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:30:00+03:00",
+      "city": "Antalya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "974f8489b4bf48b0f774f7b5f85263435b23af8329d9a2e4646175029fd499da",
+      "application_start": "2026-12-21",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Antalya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/mrwjstcq/zonguldak-merkez-sydv.pdf",
+      "title": "Temizlik — Kurum Dışı Kamu İşçi Alım İlanı – Zonguldak Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:30:00+03:00",
+      "city": "Zonguldak",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "39b803312811b5a7b63d710a69fd52c4253a1e6910a421e78a326078f1f38b57",
+      "application_start": "2026-12-21",
+      "occupation": "Temizlik",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Zonguldak"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zwyl3pb2/kurum-dışı-kamu-işçi-alımı-ilan-formu-omue-5.pdf",
+      "title": "AŞÇI — Kurum Dışı Kamu İşçi Alım İlanı – SAMSUN ONDOKUZ MAYIS ÜNİVERSİTESİ SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI İKTİSADİ İŞLETMESİ",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "Samsun",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "0c011791a535f46e7305bc13b329643a753d16ed41fc8b2e48032b83b0e37620",
+      "application_start": "2026-12-19",
+      "occupation": "AŞÇI",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Samsun"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/vldbg0na/metro-aş.pdf",
+      "title": "Mekanik Sistemler Mühendisi — Kurum Dışı Kamu İşçi Alım İlanı – İZMİR METRO İZMİR BÜYÜKŞEHİR BELEDİYESİ METRO İŞLETMECİLİĞİ",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T23:59:00+03:00",
+      "city": "İzmir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-19",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "051d302734959b24e595c5f5a8c2b73a9c449f00e03a6642e292db008636397a",
+      "application_start": "2026-12-22",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-19",
+      "occupation": "Mekanik Sistemler Mühendisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "elektronik muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İzmir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf",
+      "title": "Voleybol Antrenörü — Kurum Dışı Kamu İşçi Alım İlanı – Turgutlu Belediye Personel A.Ş-20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "f69fa3ec04dee5afa8b0614295f76eb72dd61c90a6eca9b29280baffb6142f5b",
+      "application_start": "2026-12-19",
+      "occupation": "Voleybol Antrenörü",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Manisa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf",
+      "title": "Voleybol — Kurum Dışı Kamu İşçi Alım İlanı – Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "d76ac2f971e319ec947aa065ff964a9b8a1c88fbb36a0ed91322184cee703aec",
+      "application_start": "2026-12-19",
+      "occupation": "Voleybol",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Manisa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf",
+      "title": "Basketbol Kondisyoner — Kurum Dışı Kamu İşçi Alım İlanı – Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz  Taah İşleri-20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "c2a7ea2825d39835dbb6c2220e58d465f78df72f155d1e73841945feb51218f1",
+      "application_start": "2026-12-19",
+      "occupation": "Basketbol Kondisyoner",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Manisa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf",
+      "title": "Basketbol Antrenörü — Kurum Dışı Kamu İşçi Alım İlanı – Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "ed85faa57bbd14b514957cff8c9f16972bd5eb567f0542eabc703420198d3b0c",
+      "application_start": "2026-12-19",
+      "occupation": "Basketbol Antrenörü",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Manisa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tipkp34q/el-te-us-mut.pdf",
+      "title": "ELEKTRİK-TESİSAT USTASI | Açık İşçi Sayısı: 1 Kişi — Kurum Dışı Kamu İşçi Alım İlanı – Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti.",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "Mersin",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "b5d0c170da009c934102fc5809bafa833ecf7d140702949b217db26e7f939ad5",
+      "application_start": "2026-12-18",
+      "occupation": "ELEKTRİK-TESİSAT USTASI | Açık İşçi Sayısı: 1 Kişi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Mersin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/spydoe4t/19-21-aralik-2026.pdf",
+      "title": "Makine Mühendisi — Kurum Dışı Kamu İşçi Alım İlanı – ESKİŞEHİR HALK EKMEK 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-22T00:01:00+03:00",
+      "city": "Eskişehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-18",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "3c7a7b2a3ef87f105ae0ae209125ca1db8d6401aba15c0099bab481c841d5575",
+      "date_warning": "Liste tarihi 2026-12-22; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-21",
+      "application_start": "2026-12-19",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-18",
+      "occupation": "Makine Mühendisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Eskişehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/rnhpjrev/ejder.pdf",
+      "title": "Aşçı — Kurum Dışı Kamu İşçi Alım İlanı – EJDER KAYAK MERKEZLERİ TURİZM İNŞAAT TAAHHÜT HAYVANCILIK  DANIŞMANLIK ORGANİZASYON SANAYİ VE TİCARET ANONİM ŞİRKETİ (AŞÇI, ARAMA KURTARMA GÖREVLİSİ,GARSON, KAYAK KİRALAMA GÖREVLİSİ, TEMİZLİK GÖREVLİSİ)",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T18:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-18",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "b1c38ac26b9447c55b9bd2242fe19fe70ea488e43c4b76c9f570d3982c46f7be",
+      "application_start": "2026-12-18",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-18",
+      "occupation": "Aşçı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/rchnxcnm/kepsut-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "title": "Eğitmen — Kurum Dışı Kamu İşçi Alım İlanı – Kepsut Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:30:00+03:00",
+      "city": "Balıkesir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "b4264f5fb96fc609b73eb7f1d339d26962ea04ef2e94f8c15258f79774d204a1",
+      "application_start": "2026-12-18",
+      "occupation": "Eğitmen",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Balıkesir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i1uf21sk/ezine-22e-yluel-bilgi-işlem-engelli-statue.pdf",
+      "title": "BİLGİ İŞLEM — Kurum Dışı Kamu İşçi Alım İlanı – Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti.",
+      "deadline": "2026-12-30",
+      "deadline_at": "2026-12-30T17:00:00+03:00",
+      "city": "Çanakkale",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "3192f9a4b3b943d1e47d66b0c702ca2459110cbc5438a4654cee2846c8d81a4c",
+      "application_start": "2026-12-18",
+      "occupation": "BİLGİ İŞLEM",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çanakkale"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/bufekusd/zonguldak-merkez-sydv-aralık-2026.pdf",
+      "title": "Koordinatör — Kurum Dışı Kamu İşçi Alım İlanı – Zonguldak Merkez Sosyal Dayanışma ve Yardımlaşma Vakfı",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T17:30:00+03:00",
+      "city": "Zonguldak",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "18d03196788680fc6a25c1730638912941bb4a8c4dd733f20a1de9cb4d62b050",
+      "application_start": "2026-12-18",
+      "occupation": "Koordinatör",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Zonguldak"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3a1bi1zl/denizli-beyağaç-esbey-inşaat-maden-temzhizmetleri-limited-şirketi.pdf",
+      "title": "Kepçe Operatörü\r — Kurum Dışı Kamu İşçi Alım İlanı – Denizli Beyağaç Esbey İnşaat Maden Temz.Hizmetleri Limited Şirketi",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-23T00:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "0a13d564a507dd78e7de7fa483990502a3d24cc9ed3c39f514363e170b847c6e",
+      "date_warning": "Liste tarihi 2026-12-23; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-22",
+      "application_start": "2026-12-18",
+      "occupation": "Kepçe Operatörü\r",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1xdp2bh2/denizli-merkezefendi-temizlik-ulaşım-inşaat-taahhuet-san-ve-ticaş.pdf",
+      "title": "MİMAR — Kurum Dışı Kamu İşçi Alım İlanı – Denizli Merkezefendi Temizlik Ulaşım İnşaat Taahhüt San. ve Tic.A.Ş.",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-22T00:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "3aabb346ea321d8a70601187b4adce9433f941aaea1ebda39d02ebb1bc3f0720",
+      "date_warning": "Liste tarihi 2026-12-22; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-21",
+      "application_start": "2026-12-18",
+      "occupation": "MİMAR",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1qgha2qt/m-s-y-d-v.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – MERSİN MEZİTLİ SOSYAL YARDIMLAŞMA VE  DAYANIŞMA VAKFI",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T23:59:00+03:00",
+      "city": "Mersin",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "9c76957a96bf614d911fd759c3feb8aef4fd9c620f9e1aa3d9abc4853429bf07",
+      "application_start": "2026-12-18",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Mersin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/y1bihxvb/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – İsper İstanbul Personel Yönetim A.Ş.",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "f456d9e4e3ea272fe38740dbf2b456668e083a54276de0d0b4040ad2ef2a877f",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-17",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xs2moyws/denizli-peraş-denizli-bueyuekşehir-belediyesi-personel-tem-ulaşım-san-ve-ticaş.pdf",
+      "title": "ELEKTRİK/MAKİNE — Kurum Dışı Kamu İşçi Alım İlanı – Denizli Peraş Denizli Büyükşehir Belediyesi Personel Tem. Ulaşım San. ve Tic.A.Ş.",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-22T00:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5d7f9599d7915c5919b4eedfef83d9b2b588ed56f2d03934d14e8868dc6511d5",
+      "date_warning": "Liste tarihi 2026-12-22; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-21",
+      "application_start": "2026-12-17",
+      "occupation": "ELEKTRİK/MAKİNE",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qvkblvcn/yunak-belediyesi-personel-hizmetleri-ltd-şti-kurum-dişi-kamu-işçi-alimi.pdf",
+      "title": "Antrenör — Kurum Dışı Kamu İşçi Alım İlanı – Konya Yunak Belediyesi Personel Hizmetleri Ltd. Şti.",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T17:00:00+03:00",
+      "city": "Konya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "e1afe86e330209c87d7a5db931496842bb9d0cc82934fe9ebbd25c67f126a11e",
+      "application_start": "2026-12-18",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-17",
+      "occupation": "Antrenör",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Konya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qchnjttn/doc01445920261217113522.pdf",
+      "title": "Muhasebe — Kurum Dışı Kamu İşçi Alım İlanı – ARTVİN ARDANUÇ BELEDİYE PERSONEL LİMİTED ŞİRKETİ(22.12.2026)",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T17:00:00+03:00",
+      "city": "Artvin",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "cfef44eb684f5af0d893ad82e87606d19e79f0219a8f8ebeed4b5b476e8d544a",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-17",
+      "occupation": "Muhasebe",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Artvin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/lfcbw0am/havran-sydv.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Balıkesir Havran Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T17:30:00+03:00",
+      "city": "Balıkesir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "d3860813e530a38a1953eb063e533513719e42b0ff46efecd0bc4619f33d9977",
+      "application_start": "2026-12-17",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Balıkesir",
+          "Sakarya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/h2xd5sqv/belkent-eleman-ilanı.pdf",
+      "title": "Destek Personeli — Kurum Dışı Kamu İşçi Alım İlanı – BELKENT AŞ",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-21T00:00:00+03:00",
+      "city": "Eskişehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5d37b6e4e58f315526b8d2d1b0460fcceb012f4f3b7a96350f0d8e9416a3b286",
+      "date_warning": "Liste tarihi 2026-12-21; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-20",
+      "application_start": "2026-12-17",
+      "occupation": "Destek Personeli",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Eskişehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/fd2ekkmc/demre-hiz-tur-inş-ve-tic-ltd-şti-21122026.pdf",
+      "title": "Çöp Kamyonu Sürücüsü — Kurum Dışı Kamu İşçi Alım İlanı – Demre Hizmet Turizm İnşaat Sanayi ve Ticaret Limited Şirketi",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T17:30:00+03:00",
+      "city": "Antalya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "982cb0c8b053a39ac44ce9020e674b543a34c5521baec7c7daa1e123e1349d65",
+      "application_start": "2026-12-17",
+      "occupation": "Çöp Kamyonu Sürücüsü",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Antalya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/dhlhmar3/tekirdağ-malkara-belde-kent-hizmetleri-sanayi-ve-ticaret-aş-21122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Tekirdağ Malkara Belde Kent Hizmetleri Sanayi ve Ticaret A.Ş. 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T23:59:00+03:00",
+      "city": "Tekirdağ",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "af0a19dee597752f0b8ebe10bbac839de487eda9ecb39a56fbb5563bf4e5bdde",
+      "application_start": "2026-12-17",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Tekirdağ"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – İsper İstanbul Personel Yönetim A.Ş.",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5ed8ed31132297b542f9737a710788afb0441b5051adc167a43b22e5de37d4b7",
+      "application_start": "2026-12-17",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf",
+      "title": "BEDEN İŞÇİSİ Niteliği — Kurum Dışı Kamu İşçi Alım İlanı – Kınyaybel İnşaat San.VeTemizlik Hizmetleri Tic.Şti.",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "İzmir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "22c12eedb37cf67d9b3d80598f0096dea6037150c120516b229e997768732c19",
+      "application_start": "2026-12-17",
+      "occupation": "BEDEN İŞÇİSİ Niteliği",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İzmir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/cs2amubs/izmir-karaburun-belediyesi-personel-ltd-şti.pdf",
+      "title": "Beden İşçisi / Engelli — Kurum Dışı Kamu İşçi Alım İlanı – İzmir Karaburun Belediyesi Personel Ltd. Şti.",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T17:30:00+03:00",
+      "city": "İzmir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "6a28ca0898f27e8562a1d62eb25005c43f7a654edf45d613db46b25ee94e3fcd",
+      "application_start": "2026-12-18",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-17",
+      "occupation": "Beden İşçisi / Engelli",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İzmir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1adh1zf3/çankırı-yeşil-eldivan-inş-mad-san-ve-tic-ltd-şti-25122026.pdf",
+      "title": "Beden işçisi — Kurum Dışı Kamu İşçi Alım İlanı – Çankırı Yeşil Eldivan İnş. Mad. San. ve Tic. Ltd. Şti.",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Çankırı",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "9fe4647fbf9cd13e99773fd67bc74fa2cfa84ee9dd4f083d86926d596860034e",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-17",
+      "occupation": "Beden işçisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çankırı"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ydgoo4aa/sarıcakaya-sydv-16-21-aralık-2026.pdf",
+      "title": "Şoför — Kurum Dışı Kamu İşçi Alım İlanı – SARICAKAYA SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-22T00:01:00+03:00",
+      "city": "Eskişehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "882d34c878cb95948aaf0a47a1faf61a7e72f2689de7f21171c75b1d8d1a4815",
+      "date_warning": "Liste tarihi 2026-12-22; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-21",
+      "application_start": "2026-12-16",
+      "occupation": "Şoför",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Eskişehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jqpjnnwm/iş-ilani.pdf",
+      "title": "Beton Parke Ve Bordür Taşı Döşeme İşçisi İ — Kurum Dışı Kamu İşçi Alım İlanı – Bağ-Kent Sağ.Eğt.Kültür San. Sos.Hiz.Tur.İnş.Gıda Tarım Pet.San. ve Tic. Ltd.Şti.",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T23:59:00+03:00",
+      "city": "İzmir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-16",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "9915048b8f3f11d03ad36eae4d78b3b4a3d531262360a1ed1ef3b17a83e432a8",
+      "application_start": "2026-12-17",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-16",
+      "occupation": "Beton Parke Ve Bordür Taşı Döşeme İşçisi İ",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İzmir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ghbdpojb/isparta-aksu-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı-25122026.pdf",
+      "title": "Temizlik Görevlisi ERKEK — Kurum Dışı Kamu İşçi Alım İlanı – Isparta Aksu Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 25.12.2026",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:30:00+03:00",
+      "city": "Isparta",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-16",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "540bbcdbff1775ee90e8d159cfa2ae4a6e62d3f25a98a51eb05499ecabbdb378",
+      "application_start": "2026-12-16",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-16",
+      "occupation": "Temizlik Görevlisi ERKEK",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Isparta",
+          "Karaman"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/2h3lmdae/dulkadiroğlu-sydv.pdf",
+      "title": "VEFA Temizlik i — Kurum Dışı Kamu İşçi Alım İlanı – Kahramanmaraş Dulkadiroğlu Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:00:00+03:00",
+      "city": "Kahramanmaraş",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "86163696a2d048755f8ef6249145decc7552de4b76f52c37f65ff2b901b52ab5",
+      "application_start": "2026-12-16",
+      "occupation": "VEFA Temizlik i",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Kahramanmaraş"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf",
+      "title": "Fizyoterapist Açık İş Sa — Kurum Dışı Kamu İşçi Alım İlanı – Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T23:59:00+03:00",
+      "city": "Burdur",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "8a6e070456b529a856ee290a597bd805d2e3a81921dc4588c572751e0e468c51",
+      "application_start": "2026-12-15",
+      "occupation": "Fizyoterapist Açık İş Sa",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Burdur"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/mnmm2nan/çemişgezek-belediyesi-per-ltd-şti-2.pdf",
+      "title": "Feribot Kaptanı — Kurum Dışı Kamu İşçi Alım İlanı – Çemişgezek Belediye Başkanlığı Personel Ltd. Şti.",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:00:00+03:00",
+      "city": "Tunceli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-15",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "9615a63c99aa2881acb5a4ac5400a67abf9a5e3ee76bf1d56ffa744c62d5feae",
+      "application_start": "2026-12-21",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-15",
+      "occupation": "Feribot Kaptanı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Tunceli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/auddxq1z/uzundere-bel.pdf",
+      "title": "Berber — Kurum Dışı Kamu İşçi Alım İlanı – Uzundere Belediyesi Personel Limited Şirketi (Berber)",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T17:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "d6d3aac104dc30b2974cc6972763e298dcb0e2fccb72a6964607c259a5f5d3a4",
+      "application_start": "2026-12-15",
+      "occupation": "Berber",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/v5unpjq5/afyonkarahisar-kırka-birlik-turz-taş-nak-gıda-tarım-ltdşti-23122026.pdf",
+      "title": "BEDEN İŞÇİSİ GENEL Sayısı:1 — Kurum Dışı Kamu İşçi Alım İlanı – Afyonkarahisar Kırka Birlik Turz. Taş. Nak. Gıda Tarım Ltd.Şti. 23.12.2026",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T00:00:00+03:00",
+      "city": "Afyonkarahisar",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-14",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "5d6919784ef9a342c292c009fbf392963d908564468a84d0f2cf07bcc877d943",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-14",
+      "occupation": "BEDEN İŞÇİSİ GENEL Sayısı:1",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Afyonkarahisar"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tagnwznk/istanbul-halk-ekmek-kurum-dışı-kamu-işçi-alım-ilan-formu-hk_ek_98349756.pdf",
+      "title": "Ücret ve Yan Haklar Uzmanı — Kurum Dışı Kamu İşçi Alım İlanı – İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş.",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "3eb2d65bdb51d91f8522647e30059faa37569c6bde4bbf02e0a27734e57df40e",
+      "application_start": "2026-12-14",
+      "occupation": "Ücret ve Yan Haklar Uzmanı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1iqlfebp/sydv.pdf",
+      "title": "Temizlik — Kurum Dışı Kamu İşçi Alım İlanı – YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "822b99c8813a3d31828d99958d1c80636e242d920c0d9f820738c8a59402d1a3",
+      "application_start": "2026-12-14",
+      "occupation": "Temizlik",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf",
+      "title": "İnşaat Mühendisi | Pozisyon — Kurum Dışı Kamu İşçi Alım İlanı – Türkiye Ulusal Gözlemevleri  (İnşaat Mühendisi)",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T17:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "bc849df0579673be38060559e4234d83d67df67cdb2a133799c90e66e40f0537",
+      "application_start": "2026-12-11",
+      "occupation": "İnşaat Mühendisi | Pozisyon",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "insaat muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/f4cb01kc/çorum-boğazkale-sosyal-yardımlaşma-ve-dayanışma-vakfı-15012027.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Çorum Boğazkale Sosyal Yardımlaşma ve Dayanışma Vakfı 15.01.2027",
+      "deadline": "2027-01-15",
+      "deadline_at": "2027-01-15T23:59:00+03:00",
+      "city": "Çorum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-11",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "40a3518c59ae4bba2ab898ab3ac73212954340654e3847ed4be1dc2d13ddbf2d",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-11",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çorum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+      "title": "Proje Finans Uzmanı — Kurum Dışı Kamu İşçi Alım İlanı – TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": "2026-12-11",
+      "notice_date_kind": "form_approval",
+      "pdf_sha256": "f591f2b4ba99d57c161554259e0d86727596032039f8b6581ef7f64b9515b51e",
+      "application_start": "2026-12-15",
+      "date_evidence": "Form Onay Bilgileri / Tarih: 2026-12-11",
+      "occupation": "Proje Finans Uzmanı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": 80.0,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adana",
+          "Ankara",
+          "Gaziantep",
+          "Hatay",
+          "Malatya",
+          "Kahramanmaraş",
+          "Kilis"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0elp2aqe/kurumdışı-işçi-alımı-kueçuekçekmece-inşaat-taah-san-ve-tic-aş-_ek_3879_261209235333_001.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş.",
+      "deadline": "2027-01-11",
+      "deadline_at": "2027-01-11T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "da240c5ec1533c385d571e4b7f384b813d1784b96bbf3339a747c35306a888b0",
+      "application_start": "2026-12-11",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/npyogmu5/esker.pdf",
+      "title": "TECRÜBELİ DİKİŞ PERSONELİ — Kurum Dışı Kamu İşçi Alım İlanı – Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş Personeli)",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T17:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "0b8210c9392f1c94fc6fd053701b7ee8122970f5998e7e6f13dddeb92c5c52cb",
+      "application_start": "2026-12-10",
+      "occupation": "TECRÜBELİ DİKİŞ PERSONELİ",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/cnmae1ck/esker.pdf",
+      "title": "DİKİŞ MAKİNELERİ — Kurum Dışı Kamu İşçi Alım İlanı – ESKER İNŞAAT TAAHHÜT ENERJİ ÜRETİM GIDA VE DERİ MAMULLERİ SANAYİ VE  TİCARET ANONİM ŞİRKETİ (DİKİŞ MAKİNALARI KURULUM VE BAKIM ONARIMCISI)",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T17:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "26700ea06a86cc6e200d08522ab079c297e899aa58fad85c371b8dd8cb5b486a",
+      "application_start": "2026-12-09",
+      "occupation": "DİKİŞ MAKİNELERİ",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/q0xlyq35/isbak2.pdf",
+      "title": "IT Personeli — Kurum Dışı Kamu İşçi Alım İlanı – İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "deadline": "2027-02-28",
+      "deadline_at": "2027-02-28T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "6520a97a03263b2701dba79a1e0d5472449bb74c11c415709da82ea3c1dd4f12",
+      "application_start": "2026-12-03",
+      "occupation": "IT Personeli",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf",
+      "title": "Satın Alma Şefi — Kurum Dışı Kamu İşçi Alım İlanı – İsbak İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "deadline": "2027-05-30",
+      "deadline_at": "2027-05-30T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "7460726442829f48b4bb969624e97c7d1801f4d589d1373d04360ccaeb0489d6",
+      "application_start": "2026-12-03",
+      "occupation": "Satın Alma Şefi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuekşehir-belediyesi-ulaşim-aş-31122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T17:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "2b4105f6b72d994fca6fe431d023962caf68c6f8cfdf18ac9afe566e65fa9a14",
+      "application_start": "2026-11-26",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Denizli Büyükşehir Belediyesi Ulaşım San.Tic. A.Ş.",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-20T00:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "f54b469a482d7afd8383dd7c5c82a66582410fb50d68abe17dab6443e9760418",
+      "date_warning": "Liste tarihi 2026-12-20; formdaki daha erken son başvuru tarihi esas alındı: 2026-12-19",
+      "application_start": "2026-09-21",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zozbfmz1/radyatoer-tamircisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "c17d536e3b5b27d78eb9c279418de360317a7679c196b70596234e8cfa824800",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/w0cpwxj4/iş-makinesi-tamircisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "f3bcdb57644c16f414dd7eef38ebed8effb7b7c53a2d55f71fc9ed2048e0c0a3",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/gekltedo/oto-lastikçi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "4a722af3e5d0e6da38a681da40edc09c658b33286219da252609be931ba324a0",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3j4pegbe/makasçı-ustası.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "8d040edbb50215a5161fe613fdb1b20dfc27ce68d0550a1832ac0e34931ee733",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1cxhnwyg/ağır-vasıta-mekanik.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "9e543f2565e0c59c14b0f458974e87cebc2962b7850117ff1863b7198efc8d3c",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0qalgnyd/dizel-motor.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "d4cd2f6b63aab1a8b82074bd62b3e2cd16eeca2107c3cf2974aaded739a90fff",
+      "application_start": "2026-08-05",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yehfpa1t/iş-makineleri-tamircisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-07-23",
+      "deadline_at": "2027-07-23T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "d53d11e2190e87ac50c5e26bed6d7f92937e003cdf7b1b306ee1460afd862c6e",
+      "application_start": "2026-07-23",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/q03dbmel/oto-elektrikçisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-07-23",
+      "deadline_at": "2027-07-23T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "079734a8888c89c0adf0c3d18123313707c1c9b5f5a18c2bc1b604303b0882b5",
+      "application_start": "2026-07-23",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zzmnevba/mihalıçcık-sydv17-21-aralık-2026.pdf",
+      "title": "ŞOFÖR — Kurum Dışı Kamu İşçi Alım İlanı – MİHALIÇÇIK SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 21.12.2026",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T00:01:00+03:00",
+      "city": "Eskişehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "4a9e515cf9d9e6ff3aa0b89f08e564cd7bfd722bf30864728713d35e161d9539",
+      "occupation": "ŞOFÖR",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Eskişehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zoagi15d/kep-iletisi-geçici-işçi-alimi_ek_geçici-işçi-ilan.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – GÜDÜL SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "90710f555e0ea0f2627fb9d3692a599e6b075e5337372809da5fbbbe32f37089",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zi0arfip/osmaneli-sydv.pdf",
+      "title": "Camikebir Mh. Yunus Söylet Cd. No: 26 Hükümet Konağı Kat: 3 SYDV Bürosu — Kurum Dışı Kamu İşçi Alım İlanı – Bilecik Osmaneli Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+      "deadline": "2026-12-29",
+      "deadline_at": "2026-12-29T17:30:00+03:00",
+      "city": "Bilecik",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "94dc9e04d2dc1cc522dbd214b32be96c34b6220052e6e3779273b63f000b992b",
+      "occupation": "Camikebir Mh. Yunus Söylet Cd. No: 26 Hükümet Konağı Kat: 3 SYDV Bürosu",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yylp4hqx/oto-mekanikeri.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-07-23",
+      "deadline_at": "2027-07-23T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "01f6991882af9082baf035142351142612dc90150879ad82adb9f5b4209536ed",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xwnnhked/kay-tur.pdf",
+      "title": "KOMİ — Kurum Dışı Kamu İşçi Alım İlanı – Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T17:00:00+03:00",
+      "city": "Kayseri",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "59e178b5ea17f3975ba52bf21cc41fdd4d5022d2a31356d7692e5002ff65bd84",
+      "occupation": "KOMİ",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Kayseri"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf",
+      "title": "Beden İşçisi — Kurum Dışı Kamu İşçi Alım İlanı – AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "e5890dc3bec09e781f1cfece535c32763184e24fab20d72611153e53eb359d11",
+      "occupation": "Beden İşçisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xgmn1tn0/sivas-goelova-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "title": "Evde yaşlı bakım hizmetleri ve\r — Kurum Dışı Kamu İşçi Alım İlanı – Sivas Gölova Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Sivas",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "9339606e9c1fea4e9b7399f7a94200780ff034d9c0119b1cd3b3d0d50d200ec9",
+      "occupation": "Evde yaşlı bakım hizmetleri ve\r",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Sivas"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xbknv2ny/çankırı-merkez-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Çankırı",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "c9b96632e5437ceef180c419e88d60e9183ea00c3fcbb9ce3779f0d3db850088",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çankırı"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xapb1lzh/payas-syvd.pdf",
+      "title": "VEFA Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Hatay Payas Sosyal Yardımlaşma ve Dayanışma Vakfı 23.12.2026",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T15:59:00+03:00",
+      "city": "Hatay",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5f2a6450d5306d36a9821bf619b9319bc8469dbd373d5c34481fb91c305232d0",
+      "occupation": "VEFA Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Van"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xaonaysg/isparta-goelbelde-imar-inşaat-mim-mueh-taş-tur-ltd-şti-21122026.pdf",
+      "title": "0 eratör\r — Kurum Dışı Kamu İşçi Alım İlanı – Isparta Gölbelde İmar İnşaat Mim. Müh. Taş. Tur. Ltd. Şti. 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T23:59:00+03:00",
+      "city": "Isparta",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5b287d3f2d96c0c1a5582370bc52748b8689c929704a2ecfca232346922f6f80",
+      "occupation": "0 eratör\r",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Isparta"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/utchs2dq/boluyu-seviyorum-personel-aş-18122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Boluyu Seviyorum Personel A.Ş. 18.12.2026",
+      "deadline": "2027-05-30",
+      "deadline_at": "2027-05-30T17:30:00+03:00",
+      "city": "Bolu",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "a4f632e4d1337505bebec874e789f9bff26337889fc280487661f88af8378d6f",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tmggnawu/kep-iletisi-personel-alım-ilanı_ustyazi-çamlıdere.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – ÇAMLIDERE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI 28.12.2026",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "593586d5841f107a41823d21a91163e201a79d6b6d2e55a17fe58adb03cb74d3",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tfoes2cb/besni-sydv-vefa.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Besni Sosyal Yardımlaşma Ve Dayanışma Vakfı",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T17:00:00+03:00",
+      "city": "Adıyaman",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "599c211c24fb3cab3b44bffcea32f39eae7465556ca1d70a2a56124e3bb8844f",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adıyaman"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/srllgwxa/sydv-ilan-formu-24122026.pdf",
+      "title": "Büro ve Saha Destek İşçisi — Kurum Dışı Kamu İşçi Alım İlanı – Turgutlu Sosyal Yardımlaşma  ve Dayanışma Vakfı Başkanlığı 24.12.2026",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T17:30:00+03:00",
+      "city": "Manisa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "2671d3e1e5ba3ed86e241683e2f9ea11bcc8dc41e54304742ddc804d44125c53",
+      "occupation": "Büro ve Saha Destek İşçisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/sddj1bvw/espark-19-21-aralık-2026.pdf",
+      "title": "Mimar — Kurum Dışı Kamu İşçi Alım İlanı – ESPARK ESKİŞEHİR PARK BAHÇE PEYZAJ TEMİZLİK A.Ş. 21.12.2026",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T00:01:00+03:00",
+      "city": "Eskişehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "9e1c15cd065c818d6556c14e68858c6a25a702ccdf078a63f9d0a1a627c98b95",
+      "occupation": "Mimar",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Eskişehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "Mersin",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "12f7fe69eb1659f9099712d21ba92418a8fefa8878db3a52000184ad8c27968c",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Mersin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/rzrlsgo4/ertansa.pdf",
+      "title": "Kasiyer — Kurum Dışı Kamu İşçi Alım İlanı – ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV  PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ  ANONİM ŞİRKETİ (KASİYER, ŞARKÜTERİ ELEMANI, MANAV, MARKET ELEMANI, BEDEN İŞÇİSİ)",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T18:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "f57746af5b03cc4b2f3949d561c553202f76e4f089b332f05256aef4842a3167",
+      "occupation": "Kasiyer",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-dışı-kamu-işçi-alımı_ek_iş-ilanı12.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "deadline": "2026-12-30",
+      "deadline_at": "2026-12-30T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "841d9583356dadf80108d70c629668c15e7014b627f89c491cd3e97d49bef5e7",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qvyneiad/makine-operatoerue.pdf",
+      "title": "MAKİNE OPERATÖRÜ i — Kurum Dışı Kamu İşçi Alım İlanı – PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (PALANDÖKEN AŞ) )MAKİNE OPERATÖRÜ- PARKE TAŞI)",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T17:00:00+03:00",
+      "city": "Erzurum",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "524bf09a9081aea5f6b6e6772443a64483304ec4d0368196ee15e1aaa35da097",
+      "occupation": "MAKİNE OPERATÖRÜ i",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Erzurum"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qmtix0rg/esenyurt-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilanı-hk_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu-31122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "398cade8720335dc6dca4a17fb4b1d894cd0f80d07d43303ea00b8e66140e3bc",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qe1jlwld/şanliurfa-halfeti-sosyal-yardimlaşma-ve-dayanişma-vakfi-1.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (1)",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T17:00:00+03:00",
+      "city": "Şanlıurfa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "3bc8401195ec4205c1ee092870e315495d8553e127e4636d08236899491c04b4",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Şanlıurfa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/pkiby5rg/merzifon-sydv.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Merzifon Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:00:00+03:00",
+      "city": "Amasya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "8e4018ed9bd3969ebc201c03172cd1ddb29f0529ae16421e4936587cd9c3867a",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Amasya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/odkbdrp3/akkışla-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Akkışla Sosyal Yardımlaşma ve Dayanışma Vakfı Kurum Dışı Kamu İşçi Alımı",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T23:59:00+03:00",
+      "city": "Kayseri",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "1bd91d6078fb97c8b88b09cebe50c09c28c386b638e54de04de6a28cdc4fec07",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nwjegqkx/muğla-bueyuekşehir-belediyesi-emek-personel-ltdşti-22122026.pdf",
+      "title": "Afet Müdahale Elemanı — Kurum Dışı Kamu İşçi Alım İlanı – Muğla Büyükşehir Belediyesi Emek Personel Ltd.Şti.-22.12.2026",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T17:30:00+03:00",
+      "city": "Muğla",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "7ff6be3e7bfe80c26c4006f291e03af833360523153f6189256adbbc5b63ec69",
+      "occupation": "Afet Müdahale Elemanı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Muğla"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ngvbse3t/bolu-yeniçağa-sydv-24122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Bolu Yeniçağa SYDV 24.12.2026",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T17:30:00+03:00",
+      "city": "Bolu",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5c7c7c00a6806eeb45dac1a0f97f7c3d9343f9c79a7db86d1cae387df158fe40",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Bolu"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf",
+      "title": "ŞOFÖR\r — Kurum Dışı Kamu İşçi Alım İlanı – BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş",
+      "deadline": "2026-12-19",
+      "deadline_at": "2026-12-19T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "70e7e09ef7e90a0a9ea88a3ec479ab51f6f980c9f63a6d54a674304bf2853b95",
+      "occupation": "ŞOFÖR\r",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ldbeqwpe/boztepe-sydv.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Boztepe Sosyal Yardımlaşma ve Dayanışma Vakfı- Temizlik Görevlisi",
+      "deadline": "2026-12-22",
+      "deadline_at": "2026-12-22T17:00:00+03:00",
+      "city": "Kırşehir",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "7c853caee2f161ef11ea9b0a1566440d487fcef1a25f60c903d09c6e2c5d1ca2",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Kırşehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jtqf1uzp/dizel-yakıt-pompası.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "a230c5a0e18800b506732b1c07613ba8260aa3024938521220dfacee08a65ed8",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jf3dw3vz/tekirdağ-bueyuekşehir-belediyesi-personel-aş-21122026.pdf",
+      "title": "BETON ASFALT SERME — Kurum Dışı Kamu İşçi Alım İlanı – Tekirdağ Büyükşehir Belediyesi Personel A.Ş. 21.12.2026",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T23:59:00+03:00",
+      "city": "Tekirdağ",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "fc9b9c37620ca282d251e0c4e3604ab4157f970c7045ecb521b15f06daeb46e4",
+      "occupation": "BETON ASFALT SERME",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Beylikdüzü Belediyesi Personel A.Ş",
+      "deadline": "2026-12-31",
+      "deadline_at": "2026-12-31T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "92ff0e4258c28b52aabf05270849926a4e6a5e9f5cfc50111aeef9a0aa74e8fb",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ifahd3ut/yuereğir-sosyal-yardimlaşma-ve-dayanişma-vakfi-başkanliği.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – ADANA YÜREĞİR SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T17:30:00+03:00",
+      "city": "Adana",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "e24ec92cc9ac89f591807318cc12d2c8b55ec3a01c8a488acb7cf5209eaed887",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adana"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
+      "title": "AR-GE Uzman Yardımcısı — Kurum Dışı Kamu İşçi Alım İlanı – İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.",
+      "deadline": "2027-01-25",
+      "deadline_at": "2027-01-25T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "dd293fe24766db16ccf8a41b6d4437a773473f42f613fcbe03ab2ab37c6440f8",
+      "occupation": "AR-GE Uzman Yardımcısı",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hg4pyd4q/şanliurfa-halfeti-sosyal-yardimlaşma-ve-dayanişma-vakfi-3.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – ŞANLIURFA HALFETİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI (3)",
+      "deadline": "2026-12-28",
+      "deadline_at": "2026-12-28T17:00:00+03:00",
+      "city": "Şanlıurfa",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "fd71e02156b653b2118fefcbc93187dcff2366424318f37300dea8d2d2c36b28",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Şanlıurfa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf",
+      "title": "Otopark Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "Burdur",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "964d8336505d371711cdbfed59e54195f574ff130709ad15c82e1a8608e1c044",
+      "occupation": "Otopark Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Burdur"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/fp1aw5hj/dv.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – ÇANKAYA İLÇESİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "ead033dac0a4515b08d271a6e4040cc36de5020ae19026ffdfca8d9c7bf8cd5c",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Ehliyet",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/dgxfi3pj/yalova-subel-personel-limited-şirketi-20122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Yalova Subel Personel Limited Şirketi 20.12.2026",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T12:00:00+03:00",
+      "city": "Yalova",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "3c1056b6a0fb681aa4c3ad320968d333139a0157c95a13cfb0d09d7852be5299",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Yalova"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ddxbmois/goeynuecek-sosyal-yardımlaşma-ve-dayanışma-vakfı.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T17:00:00+03:00",
+      "city": "Amasya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "20ac1d832b3655a5a4336c9e21d9a0480a3c6f98f2932c5a0666a39179f94605",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Amasya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf",
+      "title": "TEMİZLİK GÖREVLİSİ — Kurum Dışı Kamu İşçi Alım İlanı – Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T17:00:00+03:00",
+      "city": "Çanakkale",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "032ed29f37443b04c033f13d3a1b74581db4c72d3a5b21d23fd352fcfad72743",
+      "occupation": "TEMİZLİK GÖREVLİSİ",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çanakkale"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/au1hbgfa/devrek-sydv-ek-1.pdf",
+      "title": "Temizlik Görevlisi — Kurum Dışı Kamu İşçi Alım İlanı – Zonguldak Devrek Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:30:00+03:00",
+      "city": "Zonguldak",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "96fac77b9856aa38b9b09ee77e0966180c443ec1351ef3c95a0b33c21b7d994f",
+      "occupation": "Temizlik Görevlisi",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Zonguldak"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/5bye0qqs/çankırı-orta-sosyal-yardımlaşma-ve-dayanışma-vakfı-24122026.pdf",
+      "title": "Geçici — Kurum Dışı Kamu İşçi Alım İlanı – Çankırı Orta Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-24",
+      "deadline_at": "2026-12-24T12:00:00+03:00",
+      "city": "Çankırı",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "9dca0988f969b3965ef5e35513e5ac15d836c287f20f3ba623a24283333f497a",
+      "occupation": "Geçici",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4w3dckon/egzos-tamircisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "69465f141987e1c68f2abbd7692941e9f5dbc70f8754f78bddc8e3164678b37d",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4vtmoktm/esenyurt-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilanı-hk_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu-25122026.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_text",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "1a5d4e2f2a04c0679fb1bdb01789a5ec565c48dea91358c3d49a4eb266b19b01",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4t0ljktn/tarama20261217_080242.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Konya Seydişehir Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-21",
+      "deadline_at": "2026-12-21T17:00:00+03:00",
+      "city": "Konya",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "5cee670bfbe405ade4b67afd4a326aa0d1a98282d5d51a61c436a25f7c2fb665",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Konya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4a0d01r0/ayancık-sydv.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Ayancık Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Sinop",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "ff64abbae1d59dc585d23e9eaa1a15320aa4c18790d17596b67d84e717a8a09b",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – KASDAŞ KADIKÖY SAĞ. TUR. EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ. YAY. SAN. VE TİC. A.Ş.",
+      "deadline": "2026-12-20",
+      "deadline_at": "2026-12-20T23:59:00+03:00",
+      "city": "İstanbul",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "2def1b6958a566029ff4dd01251590f268bc8095f2d92ae5debfc0d4e24b79e9",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/2onpjgtl/denizli-merkezefendi-temizlik-ulaşım-inşaat-taahhuet-san-ve-ticaş.pdf",
+      "title": "Kurum Dışı Kamu İşçi Alım İlanı – Denizli Merkezefendi Temizlik Ulaşım İnşaat Taahhüt San. ve Tic.A.Ş.",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T00:00:00+03:00",
+      "city": "Denizli",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "ca8b6c4800cd818b5b1b6fee31dc9ff31543ac1838b6877817537be257727902",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "İşçi"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Denizli"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0hajmg4j/fren-tamircisi.pdf",
+      "title": "USTA — Kurum Dışı Kamu İşçi Alım İlanı – ANKARA BELKA A.Ş.",
+      "deadline": "2027-08-05",
+      "deadline_at": "2027-08-05T23:59:00+03:00",
+      "city": "Ankara",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "0bcdcfdcfd7321a70e39e61679d0d2567de49b0fb2fa8323d1f98c190fbd8109",
+      "occupation": "USTA",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/03sfn5jz/çankırı-merkez-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+      "title": "Yaşlı ve Engelli Bakımı / Temizlik Personeli — Kurum Dışı Kamu İşçi Alım İlanı – Çankırı Merkez Sosyal Yardımlaşma ve Dayanışma Vakfı",
+      "deadline": "2026-12-25",
+      "deadline_at": "2026-12-25T17:00:00+03:00",
+      "city": "Çankırı",
+      "source_id": "iskur",
+      "source_name": "İŞKUR — kurum dışı kamu işçi alımı",
+      "hiring_feed": true,
+      "date_method": "pdf_ocr",
+      "notice_date": null,
+      "notice_date_kind": null,
+      "pdf_sha256": "c3a240383639bde5e2020ce41ad7540de6e8462bd52d3d477f48739b814ee7f1",
+      "occupation": "Yaşlı ve Engelli Bakımı / Temizlik Personeli",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çankırı"
+        ],
+        "nationwide": false
+      }
+    }
+  ]
+}
