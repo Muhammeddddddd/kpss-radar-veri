@@ -1,0 +1,2550 @@
+{
+  "schema_version": 3,
+  "checked_at": "2026-12-26T14:22:01.953930+03:00",
+  "coverage": {
+    "listed": 144,
+    "reported_total": 144,
+    "listing_complete": true,
+    "candidates": 66,
+    "records": 55,
+    "outcomes": {
+      "verified": 55,
+      "deadline_unreadable": 9,
+      "closed": 2
+    }
+  },
+  "records": [
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "title": "Şırnak Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "institution": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-11",
+      "application_start": "2026-12-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …/isealim ) platformu uzerinden yapilacaktir. 2- basvurular, 25.12.2026 saat 09:00 itibariyla baslayip 11.01.2027 saat 13:00'te sona erecektir. elektronik ortamda yasanabi…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "elektrik muhendisligi",
+          "elektronik muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3, P93, P94",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Şırnak"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani",
+      "title": "Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-08",
+      "application_start": "2026-12-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …icin basvuru sekli ve yeri 1. basvurular elektronik ortamda 25.12.2026 gunu saat 08:00 baslayacak ve 08.01.2027 saat 18:00’de sona erecektir. 2. basvurmak isteyen adaylar…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara",
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani",
+      "title": "Devlet Hava Meydanları İşletmesi Trafik Kontrolörü Alım İlanı",
+      "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ)",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-06",
+      "application_start": "2026-12-30",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …secme sinavina veya yazili sinava cagrilacaktir. basvurular 30.12.2026-06.01.2027 tarihleri arasinda e-devlet uzerinde devlet hava meydanlari isletmesi genel mudurlugu -…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adıyaman",
+          "Aydın",
+          "Elazığ",
+          "Erzurum",
+          "Gaziantep",
+          "Gümüşhane",
+          "Hakkâri",
+          "İstanbul",
+          "Kars",
+          "Kütahya",
+          "Mardin",
+          "Trabzon",
+          "Şanlıurfa",
+          "Van",
+          "Yozgat",
+          "Bayburt",
+          "Şırnak",
+          "Iğdır"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338457/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-arff-memuru-alim-ilani",
+      "title": "Devlet Hava Meydanları İşletmesi ARFF Memuru Alım İlanı",
+      "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ)",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-06",
+      "application_start": "2026-12-30",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …kten baslamak uzere yazili sinava cagrilacaktir. basvurular 30.12.2026-06.01.2027 tarihleri arasinda e-devlet uzerinde devlet hava meydanlari isletmesi genel mudurlugu-ka…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": 70.0,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adıyaman",
+          "Ağrı",
+          "Artvin",
+          "Aydın",
+          "Bingöl",
+          "Elazığ",
+          "Erzurum",
+          "Gümüşhane",
+          "Hakkâri",
+          "Kars",
+          "Kastamonu",
+          "Mardin",
+          "Muş",
+          "Rize",
+          "Siirt",
+          "Sinop",
+          "Sivas",
+          "Tokat",
+          "Trabzon",
+          "Van",
+          "Yozgat",
+          "Bayburt",
+          "Şırnak",
+          "Iğdır"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338452/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-dernekler-denetci-yardimcisi-giris-sinav-ilani",
+      "title": "İçişleri Bakanlığından Dernekler Denetçi Yardımcısı Giriş Sınav İlanı",
+      "institution": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-04-02",
+      "application_start": "2027-03-29",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …mligini ibraz ederek temin edebileceklerdir. 2- basvurular; 29 mart - 02 nisan 2027 tarihleri arasinda bakanligimizin www.icisleri.gov.tr adresli internet sitesindeki “du…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-stajyer-kontrolor-giris-sinav-ilani",
+      "title": "İçişleri Bakanlığından Stajyer Kontrolör Giriş Sınav İlanı",
+      "institution": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-03-26",
+      "application_start": "2027-03-22",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …imligini ibraz ederek temin edebileceklerdir. 2- basvurular 22-26 mart 2027 tarihleri arasinda e-devlet uzerinden icisleri bakanligi kariyer kapisi-kamu ise alim ve/veya…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2338448/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-il-planlama-uzman-yardimcisi-giris-sinav-duyurusu",
+      "title": "İçişleri Bakanlığından İl Planlama Uzman Yardımcısı Giriş Sınav Duyurusu",
+      "institution": "T.C. İÇİŞLERİ BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-25",
+      "notice_date_kind": "published",
+      "deadline": "2027-04-02",
+      "application_start": "2027-03-29",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …imligini ibraz ederek temin edebileceklerdir. 2- basvurular 29 mart - 02 nisan 2027 tarihleri arasinda bakanligimizin www.icisleri.gov.tr adresli internet sitesindeki “du…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adana",
+          "Ankara",
+          "Aydın",
+          "Balıkesir",
+          "Bursa",
+          "Denizli",
+          "Diyarbakır",
+          "Erzurum",
+          "Eskişehir",
+          "Gaziantep",
+          "Hatay",
+          "İstanbul",
+          "İzmir",
+          "Kayseri",
+          "Kocaeli",
+          "Konya",
+          "Malatya",
+          "Manisa",
+          "Kahramanmaraş",
+          "Şanlıurfa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2336853/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cevre- sehircilik ve iklim degisikligi bakanligi-cevre-ve-sehircilik-uzman-yardimcisi-alim-ilani",
+      "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Çevre ve Şehircilik Uzman Yardımcısı Alım İlanı",
+      "institution": "ÇEVRE ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-24",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-31",
+      "application_start": "2026-12-24",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …. 2. basvurular 2.1. basvuru sureci • adaylar basvurularini 24 aralik 2026 persembe gunu baslayip 31 aralik 2026 persembe gunu saat 23:59:59’a kadar e-devlet uzerinden ce…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "cevre  muhendisligi",
+          "cevre muhendisligi",
+          "harita muhendisligi",
+          "insaat  muhendisligi",
+          "insaat muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2336848/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-haci-bayram-veli-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "title": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "institution": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-24",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-07",
+      "application_start": "2026-12-24",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …abul edilmeyecektir. basvuru baslangic tarihi: 24.12.2026 / basvuru bitis tarihi: 07.01.2027 basvurular, baslangic tarihinde saat 09:00 itibariyla baslayip bitis tarihind…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2336844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-samsun universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "title": "Samsun Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+      "institution": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-24",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-07",
+      "application_start": "2026-12-24",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …askanligi telefon numarasi 0 362 313 00 55 (1151-1155-1153) son basvuru tarihi 07/01/2027 (mesai bitimine kadar) sonuc aciklama tarihi 11/01/2027 (mesai bitimine kadar)…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Samsun"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
+      "title": "Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
+      "institution": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-23",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-06",
+      "application_start": "2026-12-23",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …ihi 23.12.2026 basvuru baslangic takvimi 23.12.2026 (09:00) son basvuru tarihi 06.01.2027 (13:00) sonuclarin ilan edilecegi internet sitesi https://www.balikesir.edu.tr/…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": 60.0,
+        "education_levels": [
+          "Ön lisans",
+          "Ortaöğretim",
+          "İlköğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Güvenlik kimliği",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Balıkesir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi vakiflar genel mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
+      "title": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+      "institution": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-22",
+      "notice_date_kind": "published",
+      "deadline": "2027-02-05",
+      "application_start": null,
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …arisiz sayilacaktir. 3.4. basvurusu kabul edilmeyen adaylar 05/02/2027 tarihi mesai bitimine kadar rehberlik ve teftis baskanligina dilekceyle elden veya posta yoluyla (…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi vakiflar genel mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
+      "title": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+      "institution": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-22",
+      "notice_date_kind": "published",
+      "deadline": "2027-02-05",
+      "application_start": null,
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …arisiz sayilacaktir. 3.4. basvurusu kabul edilmeyen adaylar 05/02/2027 tarihi mesai bitimine kadar rehberlik ve teftis baskanligina dilekceyle elden veya posta yoluyla (…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332240/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi kapadokya alan baskanligi-personel-alim-ilani",
+      "title": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI KAPADOKYA ALAN BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": false,
+      "notice_date": "2026-12-21",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-11",
+      "application_start": "2026-12-28",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …mamak. 3-giris sinavina basvuru sekli ve suresi basvurular, 28/12/2026-11/01/2027 tarihleri arasinda dijital ortamda alinacaktir. sinava katilmak isteyen adaylar basvurul…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "insaat   muhendisligi",
+          "insaat  muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim",
+          "İkamet koşulu",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3, P93, P94",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Nevşehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+      "title": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak",
+      "institution": "CUMHURBAŞKANLIĞI DEVLET ARŞİVLERİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-21",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-31",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …n belgeler basvuru sekli ve suresi 1. adaylar basvurularini 21/12/2026 (09:00) - 31/12/2026 (23:59) tarihleri arasinda e-devlet kapisi uzerinden “devlet arsivleri baskanl…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Güvenlik kimliği"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara",
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332389/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kadikoy-belediye-baskanligi-zabita-memur-alim-ilani",
+      "title": "Kadıköy Belediye Başkanlığı Zabıta Memur Alım İlanı",
+      "institution": "KADIKÖY BELEDİYESİ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-20",
+      "notice_date_kind": "published",
+      "deadline": "2027-03-19",
+      "application_start": "2027-03-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …: adaylar, sozlu ve uygulamali sinava katilabilmek icin; a) 15/03/2027 - 19/03/2027 tarihleri arasinda, mesai gunlerinde saat 8:30-16:00 arasinda, yukarida sayilan belgel…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3, P93, P94",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332299/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-itfaiye-eri-alim-ilani",
+      "title": "Konya Büyükşehir Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+      "institution": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-19",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-29",
+      "application_start": "2027-01-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …: adaylar, sozlu ve uygulamali sinava katilabilmek icin; a) 25/01/2027 tarihinden 29/01/2027 tarihi mesai bitimine kadar, yukarida sayilan belgeler ile birlikte, boy ve k…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Konya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+      "title": "Konya Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
+      "institution": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-19",
+      "notice_date_kind": "published",
+      "deadline": "2027-02-11",
+      "application_start": "2027-02-09",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) elektronik ortamda basvurular, 09/02/2027-11/02/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin https://memuralim…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3",
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar muhendisligi",
+          "cevre muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik muhendisligi",
+          "harita muhendisligi",
+          "insaat muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3, P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Konya"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+      "title": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
+      "institution": "EMİRDAĞ BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-19",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-22",
+      "application_start": "2027-01-20",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) basvurular elektronik ortamda, 20/01/2027-22/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin info@emirdag.bel.…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "harita muhendisligi",
+          "insaat muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Afyonkarahisar"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+      "title": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+      "institution": "ADIYAMAN BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-18",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-27",
+      "application_start": "2027-01-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) basvurular elektronik ortamda, 25/01/2027- 27/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin ikaynak@adiyaman…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adıyaman"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+      "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+      "institution": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-18",
+      "notice_date_kind": "published",
+      "deadline": "2027-02-19",
+      "application_start": "2027-02-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …adaylar, yazili ve uygulamali sinava katilabilmek icin; a) 15/02/2027 tarihinden 19/02/2027 tarihi mesai bitimine kadar, www.mersin.bel.tr adresinden elektronik ortamda…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Mersin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani",
+      "title": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
+      "institution": "SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-04",
+      "application_start": "2026-12-17",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …olmak. 2.basvuru sekli, yeri ve tarihi a )sinav basvurulari 17/12/2026 tarihinde baslayacak ve basvurular 04/01/2027 tarihi saat 15:00’da sona erecektir. adaylar basvurul…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Ehliyet",
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-vergi-denetim-kurulu-baskanligi-100-vergi-mufettis-yardimcisi-alacak",
+      "title": "Vergi Denetim Kurulu Başkanlığı 100 Vergi Müfettiş Yardımcısı Alacak",
+      "institution": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": false,
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "published",
+      "deadline": "2027-03-12",
+      "application_start": "2027-03-01",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …ari gecersiz sayilacaktir. 4- sinav basvurusu: - basvurular 1 mart 2027 pazartesi gunu saat 09.00’da baslayip 12 mart 2027 cuma gunu saat 17.30’da sona erecektir. - basvu…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar   muhendisligi",
+          "bilgisayar muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik muhendisligi",
+          "insaat muhendisligi",
+          "makine   muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+      "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+      "institution": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …muracaatlar, basvuru sartlarini tasiyan adaylar tarafindan 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasinda “ sinav.diyanet.gov.tr ” adresi araciligi ile ya…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+      "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+      "institution": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …muracaatlar, basvuru sartlarini tasiyan adaylar tarafindan 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasinda “ sinav.diyanet.gov.tr ” adresi araciligi ile ya…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+      "title": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
+      "institution": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-17",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …muracaatlar, basvuru sartlarini tasiyan adaylar tarafindan 18.12.2026-28.12.2026 (saat 16.30’a kadar) tarihleri arasinda “ sinav.diyanet.gov.tr ” adresi uzerinden yapila…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+      "title": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+      "institution": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-15",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-30",
+      "application_start": "2026-12-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …eler - basvuru sekli - yeri - tarihi adaylar, basvurularini 15.12.2026 - 30.12.2026 tarihleri arasinda e-devlet uzerinde kariyer kapisi https://kariyerkapisi.gov.tr/iseal…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar   muhendisligi",
+          "bilgisayar muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik   muhendisligi",
+          "elektronik  muhendisligi",
+          "elektronik muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
+      "title": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
+      "institution": "ADALET BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-15",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-29",
+      "application_start": "2026-12-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …urular kariyer kapisi platformundan yapilacak olup, adaylar 15.12.2026-29.12.2026 tarihleri arasinda saat 23.59.59’a kadar kariyer kapisi https://kariyerkapisi.gov.tr/ise…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar  muhendisligi",
+          "elektrik  muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik  muhendisligi",
+          "elektronik muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "title": "Mardin Artuklu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "institution": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-15",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-29",
+      "application_start": "2026-12-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …en 15/12/2026- 29/12/2026 tarihleri arasinda alinacaktir. • basvuru tarihleri: 15/12/2026 - 29/12/2026 • basvurular, baslangic tarihinde saat 09:00 itibariyla baslayip bi…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P94"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "İkamet koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P94",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Mardin"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+      "title": "Adalet Bakanlığı Sözleşmeli Mühendis Alım İlanı",
+      "institution": "ADALET BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-15",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-29",
+      "application_start": "2026-12-15",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …urular kariyer kapisi platformundan yapilacak olup, adaylar 15.12.2026 - 29.12.2026 tarihleri arasinda saat 23.59.59’a kadar kariyer kapisi https://kariyerkapisi.gov.tr/i…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar  muhendisligi",
+          "bilgisayar muhendisligi",
+          "elektrik  muhendisligi",
+          "elektrik muhendisligi",
+          "elektronik  muhendisligi",
+          "elektronik muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Deneyim"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
+      "title": "İpekyolu Kalkınma Ajansı Personel Alım İlanı",
+      "institution": "İPEKYOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-14",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-20",
+      "application_start": "2027-01-06",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …p ilinde gorevlendirilecektir. sinav ilan tarihi 14.12.2026 basvuru tarihleri 06.01.2027-20.01.2027 sinava katilmaya hak kazanan adaylarin ilani 25.01.2027 sozlu yarisma…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Adıyaman",
+          "Gaziantep",
+          "Kilis"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "title": "Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+      "institution": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-14",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-29",
+      "application_start": "2026-12-14",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …yayim tarihi 14.12.2026 basvuru baslangic tarihi 14.12.2026 son basvuru tarihi 29.12.2026 basvurularin yapilacagi internet sitesi https://kariyerkapisi.gov.tr/isealim bas…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3",
+          "P93",
+          "P94"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3, P93, P94",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+      "title": "Atatürk Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+      "institution": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-14",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-14",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …ina yuklemeleri gerekmektedir. 3- basvuru sekli ve zamani • basvuru tarihleri: 14.12.2026 - 28.12.2026 • basvurular, e-devlet kapisi’nda ataturk universitesi - kariyer ka…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3",
+          "P94"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans",
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3, P94",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+      "title": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı",
+      "institution": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-14",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-14",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …ir. basvuru yeri, tarihleri ve istenen belgeler 1. adaylar, 14/12/2026 - 28/12/2026 tarihleri arasinda e-devlet uzerinden orman genel mudurlugu - kariyer kapisi kamu ise…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Sertifika"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
+      "title": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
+      "institution": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-11",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-08",
+      "application_start": null,
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …meye hak kazanamazlar. giris sinavina basvuracak adaylarin, son basvuru tarihi 08/01/2027 itibariyla asagidaki genel ve ozel sartlari tasimalari gerekir: a) 657 sayili de…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara",
+          "İstanbul",
+          "İzmir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani",
+      "title": "Nükleer Düzenleme Kurumundan Personel Alım İlanı",
+      "institution": "NÜKLEER DÜZENLEME KURUMU",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-10",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-31",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …k. 2- sinav basvuru sekli, tarihi ve yeri sinav basvurulari 21 aralik 2026 pazartesi gunu saat 14.00’te baslayip 31 aralik 2026 persembe gunu saat 23.59’da sona erecektir…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde ili bozkoy belediye baskanligindan-zabita-memuru-alim-ilani",
+      "title": "Niğde İli Bozköy Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+      "institution": "BOZKÖY BELEDİYE BŞK.",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-10",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-20",
+      "application_start": "2027-01-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …: adaylar, sozlu ve uygulamali sinava katilabilmek icin; a) 18/01/2027 - 20/01/2027 tarihleri arasinda, mesai gunlerinde saat 08:30/12:30 - 13:30/17:30 arasinda, yukarida…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Niğde"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk ili safranbolu belediye baskanligindan-sozlesmeli-personel-alim-ilani",
+      "title": "Karabük İli Safranbolu Belediye Başkanlığından Sözleşmeli Personel Alım İlanı",
+      "institution": "SAFRANBOLU BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-10",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-27",
+      "application_start": "2027-01-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) basvurular elektronik ortamda, 25/01/2027 - 27/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin basvuru@safranb…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Karabük"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+      "title": "Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+      "institution": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-10",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-10",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …caktir. basvuru takvimi basvuru baslangic tarihi 10.12.2026 son basvuru tarihi 28.12.2026 basvuru sonuclarini aciklama tarihi 06.01.2027 sonuclarin ilan edilecegi interne…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P94"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "P94",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Bursa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul ili zeytinburnu belediye baskanligindan-zabita-memuru-alim-ilani",
+      "title": "İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+      "institution": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-09",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-13",
+      "application_start": "2027-01-11",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …: adaylar, sozlu ve uygulamali sinava katilabilmek icin; a) 11/01/2027 - 13/01/2027 tarihleri arasinda, mesai saatleri icerisinde yukarida sayilan belgeler ile birlikte,…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligindan-sozlesmeli-restorator-alim-ilani",
+      "title": "Kültür ve Turizm Bakanlığından Sözleşmeli Restoratör Alım İlanı",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-08",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-30",
+      "application_start": "2026-12-16",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …. 4. basvuru sekli ve yeri 1. basvurular elektronik ortamda 16.12.2026-30.12.2026 tarihleri arasinda alinacaktir. 2. basvurmak isteyen adaylar, e-devlet kapisi uzerinden…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Deneyim",
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Diğer sözleşmeli"
+        ],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara",
+          "Muğla"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+      "title": "İlk Defa Atanmak Üzere Memur Alım İlanı",
+      "institution": "MUCUR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-08",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-20",
+      "application_start": "2027-01-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) basvurular elektronik ortamda, 18/01/2027 - 20/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin mucurinsankayna…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Kırşehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
+      "title": "Gerede Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+      "institution": "GEREDE BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-05",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-08",
+      "application_start": "2027-01-06",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …: adaylar, sozlu ve uygulamali sinava katilabilmek icin; a) 06/01/2027 - 08/01/2027 tarihleri arasinda, mesai gunlerinde saat 08:30/17:30 arasinda, yukarida sayilan belge…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P94"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Ortaöğretim"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P94",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Bolu"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
+      "title": "Ankara Kalkınma Ajansı Personel Alım İlanı",
+      "institution": "ANKARA KALKINMA AJANSI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-05",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-11",
+      "application_start": "2026-12-25",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …tablo 1: basvuru ve sinav takvimi* ilan tarihi: 05.12.2026 basvuru tarihleri: 25.12.2026-11.01.2027 basvuru yeri: adaylar, ilana kariyer kapisi (https://kariyerkapisi.go…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2314171/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani",
+      "title": "Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
+      "institution": "KUZEY ANADOLU KALKINMA AJANSI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-04",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-14",
+      "application_start": "2026-12-24",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sayilir. tablo 1: basvuru ve sinav takvimi* basvuru tarihi 24.12.2026 - 14.01.2027 basvuru yeri adaylar, ilana e-devlet kapisi uzerinden “kuzey anadolu kalkinma ajansi -…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [
+          "2026"
+        ],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "bilgisayar \n \n\t\t\tmuhendisligi",
+          "cevre \n \n\t\t\tmuhendisligi",
+          "insaat muhendisligi",
+          "makine muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "2026",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Çankırı",
+          "Kastamonu",
+          "Sinop"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
+      "title": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
+      "institution": "MUCUR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-03",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-20",
+      "application_start": "2027-01-18",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a) basvurular elektronik ortamda, 18/01/2027 - 20/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin mucurinsankayna…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Kırşehir"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2309962/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alinacaktir",
+      "title": "Bireysel danışmanlık hizmeti alınacaktır",
+      "institution": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-03",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-31",
+      "application_start": null,
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …duyurulari sayfasinda belirtilen cv formatina uygun olarak) en gec 31 aralik 2026 tarihi saat 16:00’ya (yerel saat) kadar asagida belirtilen adrese elektronik posta yoluy…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
+      "title": "Müfettiş Yardımcısı Alım İlanı",
+      "institution": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ)",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-02",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …rdimciligi yarisma sinavina katilabilmek icin basvurularini 21/12/2026 pazartesi gunu baslayip 28/12/2026 pazartesi gunu saat 23:59:59’a kadar (https://www.turkiye.gov.tr…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+      "title": "Bireysel Danışmanlık Hizmeti Alım İlanı",
+      "institution": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-12-01",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-29",
+      "application_start": null,
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …duyurulari sayfasinda belirtilen cv formatina uygun olarak) en gec 29/12/2026 tarihi saat 16:00’ya (yerel saat) kadar asagida belirtilen adrese elektronik posta yoluyla p…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
+      "title": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
+      "institution": "GELİR İDARESİ BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-30",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-20",
+      "application_start": "2027-01-13",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …ru yapmis olmak. iv- sinav basvurusu - sinava on basvurular 13-20 ocak 2027 tarihleri arasinda, nihai basvurular ise 29 ocak - 3 subat 2027 tarihleri arasinda alinacaktir…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
+      "title": "İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+      "institution": "İSTANBUL BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-30",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-28",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …rdimciligi yarisma sinavina katilabilmek icin basvurularini 21/12/2026 pazartesi gunu baslayip 28/12/2026 pazartesi gunu saat 23:59:59’a kadar ( https://www.turkiye.gov.t…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "İstanbul"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2307835/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-buyuksehir-belediye-baskanligi-zabita-memuru-alim-ilani",
+      "title": "Bursa Büyükşehir Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+      "institution": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-30",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-08",
+      "application_start": "2027-01-04",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …k icin; a) adaylar, yukarida belirtilen basvuru belgelerini 04/01/2027 - 08/01/2027 tarihleri arasinda, (mesai gunlerinde saat 08:00-17:00 arasinda), yukarida sayilan bel…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3",
+          "P93"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans",
+          "Ön lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3, P93",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara",
+          "Bursa"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani",
+      "title": "Başyayla Belediye Başkanlığı Memur Alım İlanı",
+      "institution": "KARAMAN BAŞYAYLA BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-30",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-08",
+      "application_start": "2027-01-06",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …katilabilmek icin: a) elektronik ortamda yapilan basvurular 06/01/2027 - 08/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin basyayla@basyay…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "insaat muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Karaman"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2307844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
+      "title": "Sağlık Bakanlığı Teftiş Kurulu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+      "institution": "SAĞLIK BAKANLIĞI TEFTİŞ KURULU BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-28",
+      "notice_date_kind": "published",
+      "deadline": "2026-12-31",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …bolum icin muracaatta bulunabileceklerdir. 2.2. basvurular 21 aralik 2026 tarihinde baslayip 31 aralik 2026 persembe gunu saat 23:59’da sona erecektir. 2.3. basvuru sira…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "multiple_or_unknown",
+        "score_types": [],
+        "exam_years": [],
+        "min_score": null,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": true,
+        "degree_terms": [],
+        "any_bachelor_degree": false,
+        "special_conditions": [
+          "Yaş koşulu"
+        ],
+        "personnel_types": [],
+        "evidence": {
+          "score_type": "",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Ankara"
+        ],
+        "nationwide": false
+      }
+    },
+    {
+      "url": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
+      "title": "Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
+      "institution": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
+      "source_id": "ilan",
+      "source_name": "İlan.gov.tr",
+      "hiring_feed": true,
+      "notice_date": "2026-11-07",
+      "notice_date_kind": "published",
+      "deadline": "2027-01-05",
+      "application_start": "2026-12-21",
+      "date_method": "official_api_detail",
+      "text": "İlan metninden okunan başvuru bilgisi: …sinava katilabilmek icin; a)elektronik ortamda basvurular, 21/12/2026-05/01/2027 tarihleri arasinda istenilen belgeler eklenmek suretiyle belediyemizin belediye@gundogmu…",
+      "criteria": {
+        "source": "official_notice",
+        "scope": "single_role",
+        "score_types": [
+          "P3"
+        ],
+        "exam_years": [],
+        "min_score": 60.0,
+        "education_levels": [
+          "Lisans"
+        ],
+        "education_codes": [],
+        "education_minimum": false,
+        "degree_terms": [
+          "insaat muhendisligi"
+        ],
+        "any_bachelor_degree": false,
+        "special_conditions": [],
+        "personnel_types": [
+          "Memur"
+        ],
+        "evidence": {
+          "score_type": "P3",
+          "exam_year": "",
+          "codes": ""
+        },
+        "cities_mentioned": [
+          "Antalya"
+        ],
+        "nationwide": false
+      }
+    }
+  ]
+}
